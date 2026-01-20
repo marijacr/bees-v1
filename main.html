@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Honey</title>
+    <link rel="stylesheet" href="main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Kumbh+Sans:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="#" id="navbar__logo">
+          <i class="fa-solid fa-bug"></i
+          ><span class="logo-text">Bee's Market</span>
+        </a>
+
+        <ul class="navbar__list">
+          <li class="navbar__item">
+            <a href="#" class="navbar__link">Home</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#" class="navbar__link">Store</a>
+          </li>
+          <li class="navbar__item">
+            <a href="#" class="navbar__link">About us</a>
+          </li>
+          <li class="navbar__btn">
+            <a href="#" class="navbar__btn"
+              ><i class="fa-solid fa-cart-shopping"></i
+            ></a>
+          </li>
+        </ul>
+
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </nav>
+
+    <section class="pop-up-overlay" id="popup-overlay">
+      <section class="pop-up" id="pop-up">
+        <p>Click this button to reveal a welcome discount code!</p>
+        <button class="click-button" id="button">Reveal</button>
+        <p id="popup-text" style="display: none">
+          Congrats, here's your discount :
+        </p>
+        <p id="discount-code" style="display: none"></p>
+      </section>
+    </section>
+
+    <main class="mainbar">
+      <div class="main__container">
+        <section class="section__left">
+          <img src="images/flower.jpg" alt="photo" id="photo" />
+        </section>
+
+        <section class="section__right">
+          <div class="section__text">
+            <h1>Get to know us better!</h1>
+          </div>
+          <div class="cards">
+            <article class="card">
+              <h2>News</h2>
+              <img src="images/news.jpg" alt="news-photo" id="news-pic" />
+            </article>
+            <article class="card">
+              <h2>About us</h2>
+              <img src="images/about-us.jpg" alt="news-photo" id="news-pic" />
+            </article>
+            <article class="card">
+              <h2>Bees</h2>
+              <img src="images/bees.jpg" alt="news-photo" id="news-pic" />
+            </article>
+          </div>
+        </section>
+
+        <section class="section__feed">
+          <h3>Products</h3>
+          <div class="section__feed__container">
+            <article class="product">
+              <h4>Flower honey</h4>
+              <img src="images/honey.jpg" alt="" />
+            </article>
+            <article class="product">
+              <h4>Mountain honey</h4>
+              <img src="images/mountaint-honey.jpg" alt="" />
+            </article>
+            <article class="product">
+              <h4>Honeycomb</h4>
+              <img src="images/honeycomb.jpg" alt="" />
+            </article>
+            <article class="product">
+              <h4>Jelly</h4>
+              <img src="images/jelly.jpg" alt="" />
+            </article>
+            <article class="product">
+              <h4>Beeswax</h4>
+              <img src="images/beeswax.jpg" alt="" />
+            </article>
+            <article class="product">
+              <h4>Homemade Candle</h4>
+              <img src="images/candle.jpg" alt="" />
+            </article>
+          </div>
+        </section>
+      </div>
+
+      <footer>
+        <div class="footer__container">
+          <article class="left">
+            <ul class="declaration">
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms and Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Newsletter</a></li>
+              <li><a href="#">Cookie Policy</a></li>
+              <li><a href="#">EN/HR</a></li>
+            </ul>
+          </article>
+          <article class="right">
+            <ul class="footer__list">
+              <li>
+                <a href="#"><i class="fa-brands fa-youtube fot"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-brands fa-instagram fot"></i></a>
+              </li>
+              <li>
+                <a href="#"><i class="fa-solid fa-envelope fot"></i></a>
+              </li>
+            </ul>
+          </article>
+          <p>© 2025 Bee's Market. All rights reserved.</p>
+        </div>
+      </footer>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>
